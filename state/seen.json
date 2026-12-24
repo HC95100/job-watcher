@@ -22,6 +22,7 @@
     "1970393557025705": "2026-12-24",
     "1970393557027218": "2026-12-24",
     "1970393557031030": "2026-12-24",
+    "1970393557038945": "2026-12-24",
     "1970393557039406": "2026-12-23",
     "1970393557039408": "2026-12-23",
     "1970393557040608": "2026-12-24",
@@ -32,9 +33,11 @@
     "1970393557044762": "2026-12-24",
     "1970393557045191": "2026-12-23",
     "1970393557045274": "2026-12-23",
+    "1970393557047550": "2026-12-24",
     "1970393557047625": "2026-12-22",
     "1970393557050730": "2026-12-24",
     "1970393557050766": "2026-12-24",
+    "1970393557050960": "2026-12-24",
     "1970393557051029": "2026-12-23",
     "1970393557051130": "2026-12-24",
     "1970393557051394": "2026-12-24",
@@ -54,8 +57,10 @@
     "1970393557108796": "2026-12-23",
     "1970393557109203": "2026-12-23",
     "1970393557113347": "2026-12-23",
+    "1970393557113364": "2026-12-24",
     "1970393557113765": "2026-12-22",
     "1970393557114433": "2026-12-23",
+    "1970393557115403": "2026-12-24",
     "1970393557115407": "2026-12-23",
     "1970393557131246": "2026-12-23",
     "1970393557131541": "2026-12-23",
@@ -74,6 +79,7 @@
     "1970393557136812": "2026-12-24",
     "1970393557136820": "2026-12-23",
     "1970393557138111": "2026-12-24",
+    "1970393557138194": "2026-12-24",
     "1970393557138316": "2026-12-23",
     "1970393557138776": "2026-12-23",
     "1970393557138811": "2026-12-24",
@@ -84,6 +90,7 @@
     "1970393557138965": "2026-12-23",
     "1970393557138967": "2026-12-23",
     "1970393557139013": "2026-12-24",
+    "1970393557139048": "2026-12-24",
     "1970393557139080": "2026-12-24",
     "1970393557139216": "2026-12-24",
     "1970393557139217": "2026-12-24",
@@ -99,6 +106,7 @@
     "1970393557140048": "2026-12-23",
     "1970393557140130": "2026-12-24",
     "1970393557140202": "2026-12-24",
+    "1970393557140203": "2026-12-24",
     "1970393557140377": "2026-12-24",
     "1970393557140417": "2026-12-24",
     "1970393557140421": "2026-12-23",
@@ -111,6 +119,7 @@
     "1970393557140519": "2026-12-24",
     "1970393557140540": "2026-12-23",
     "1970393557140542": "2026-12-24",
+    "1970393557140632": "2026-12-24",
     "1970393557140873": "2026-12-23",
     "1970393557142386": "2026-12-24",
     "1970393557145044": "2026-12-23",
@@ -129,7 +138,8 @@
     "1970393557152985": "2026-12-24",
     "1970393557153540": "2026-12-24",
     "1970393557157433": "2026-12-24",
-    "1970393557159012": "2026-12-24"
+    "1970393557159012": "2026-12-24",
+    "1970393557162210": "2026-12-24"
    },
    "started": "2026-12-22"
   },
@@ -226,7 +236,7 @@
   },
   "https://careers.amd.com/careers-home/jobs": {
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 6
+   "fails": 7
   },
   "https://careers.bcg.com/global/en/search-results": {
    "count": 966,
@@ -1208,15 +1218,24 @@
    "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/Almaty-Manager-in-Audit-Department-050060/1459554633/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Amsterdam-Manager-Global-Business-Services-Continuous-Improvement-Business-Consulting-Finance-1083-HP/1415274833/": "2026-12-24",
     "https://careers.ey.com/ey/job/Amsterdam-Senior-IT-Auditor-SAP-1083-HP/1431572533/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Athens-EY-Studio%2B-Creative-Lead-15125/1285762001/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Atlanta-National-Consulting-Microsoft-Enterprise-Platform-Senior-Manager-%28Architect-&-Solution-Lead-Role-GA-30309/1409030633/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Auckland-Cyber-Resilience-Manager-Cybersecurity-1010/1407717333/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1459540833/": "2026-12-22",
     "https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1460030533/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1451843133/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Bengaluru-EY-GDS-Consulting-AI-And-DATA-Palantir-Foundry-Developer-KA-560048/1460149333/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bengaluru-Executive-Director-Transition-Solution-Design-&-Execution-Lead%2C-Tech-Ops-Managed-Services-KA-560016/1459601533/": "2026-12-22",
     "https://careers.ey.com/ey/job/Bengaluru-FSRC-SFAS-CLO-SENIOR-KA-560016/1459555533/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Bengaluru-Risk-Consulting-Actuarial-ALFA-Manager-KA-560016/1460065233/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bengaluru-Risk-Consulting-Actuarial-Prophet-Life-Manager-KA-560016/1451047333/": "2026-12-23",
     "https://careers.ey.com/ey/job/Bengaluru-Security-Engineer-KA-560048/1460068133/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bengaluru-Senior-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Bangalore-KA-560001/1459854033/": "2026-12-22",
     "https://careers.ey.com/ey/job/Bengaluru-Senior-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Bangalore-KA-560001/1459856833/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Bengaluru-TC-CS-CTM-Pentesting-Senior-KA-560048/1459661633/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Bengaluru-TC-CS-IAM-CyberArk-Senior-KA-560016/1405545633/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bengaluru-Transition-Solution-Design-&-Execution-Lead%2C-Finance-Managed-Services-KA-560016/1460066033/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bengaluru-WFM-Workforce-Software-%28WFS%29-Manager-KA-560016/1429803833/": "2026-12-23",
     "https://careers.ey.com/ey/job/Berlin-EY-Parthenon-%28Senior%29-Consultant-Technology-Due-Diligence-Strategy-and-Transactions-%28wmd%29-BE-10117/1431340833/": "2026-12-22",
@@ -1224,6 +1243,7 @@
     "https://careers.ey.com/ey/job/Bermuda-FSO-Assurance-Financial-Accounting-Advisory-Services-Senior-HM08/1421307333/": "2026-12-23",
     "https://careers.ey.com/ey/job/Bermuda-FSO-Tax-FATCACRSInformation-Reporting-%28CbCR%29-Senior-Manager-HM08/1421454933/": "2026-12-23",
     "https://careers.ey.com/ey/job/Bilbao-Consultora-RPA-Junior-UiPath-48009/1459635633/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Blumenau-Gerente-de-Impostos-Diretos%2C-Blumenau-SC-89010-204/1460808033/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bogot%C3%A1-D_C_-Cloud-&-DevOps-Engineer-Bogo/1460450333/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bogot%C3%A1-D_C_-Especialista-de-Estrategia-y-Ejecuci%C3%B3n-Bog-Bogo/1460415933/": "2026-12-24",
     "https://careers.ey.com/ey/job/Bogot%C3%A1-D_C_-HUB-Consultor-SAP-ABAP-1-1-Bogo/1459897933/": "2026-12-22",
@@ -1233,6 +1253,7 @@
     "https://careers.ey.com/ey/job/Buenos-Aires-EY-Web-and-Content-Specialist-Senior-CABA-1437/1460270433/": "2026-12-24",
     "https://careers.ey.com/ey/job/CABA-Internal-Communications-&-Engagement-Supervising-Associate-EY-Global-Delivery-Services-B-1001/1457791533/": "2026-12-24",
     "https://careers.ey.com/ey/job/CABA-Marketing-Manager%2C-Global-Ecosystem-Partner-Experience-Supervising-Associate-EY-GDS-B-1001/1460391433/": "2026-12-24",
+    "https://careers.ey.com/ey/job/CABA-SAP-Solution-Architect-EY-GDS-B-1001/1394248933/": "2026-12-24",
     "https://careers.ey.com/ey/job/CABA-Senior-SAP-Technical-Delivery-Lead-EY-GDS-B-1001/1460230533/": "2026-12-24",
     "https://careers.ey.com/ey/job/CABA-SuccessFactors-Compensation-Consultant-EY-Global-Delivery-Services-B-1001/1451332733/": "2026-12-24",
     "https://careers.ey.com/ey/job/CABA-SuccessFactors-Employee-Central-Consultant-EY-Global-Delivery-Services-B-1001/1451311933/": "2026-12-24",
@@ -1244,13 +1265,24 @@
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459549333/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459550533/": "2026-12-22",
     "https://careers.ey.com/ey/job/Chennai-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Chennai-TN-600113/1459551033/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460838433/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Chennai-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460841033/": "2026-12-24",
     "https://careers.ey.com/ey/job/Chennai-Senior-Consultant-Tech-Consulting-National-CNS-TC-SAP-Chennai-TN-600113/1445525933/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Chennai-Senior-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460824533/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Chennai-Senior-Project-Consultant-PAS-WKFA-NAT-CNS-PC-WORKFORCE-ADVISORY-Chennai-TN-600113/1460831033/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Christchurch-Senior-Manager-Audit-Christchurch-8013/1460463533/": "2026-12-24",
     "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Senior-Manager-de-Riesgos-y-Control-Interno-CDMX-Ciud-11520/1459878433/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Denver-Sector-Technology_TMT_Telecom_Manager_LOCATION-Denver-or-Philadelphia-CO-80202-5663/1441648733/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Diegem-Consultant-HROnsite-Industries-1831/1411325133/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Diegem-Manager-Global-Indirect-Tax-Compliance-Sector-focus-Industries-1831/1411321233/": "2026-12-24",
     "https://careers.ey.com/ey/job/Diegem-Manager-Transaction-Tax-Industries-1831/1410888933/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Diegem-Senior-Consultant-Indirect-Tax-Technology-SAP-Document-Reporting-&-Compliance-1831/1411328433/": "2026-12-24",
     "https://careers.ey.com/ey/job/Diegem-Senior-Consultant-Manufacturing-Supply-Chain-and-Operations-Industries-1831/1410925933/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Diegem-Senior-Technology-Risk-Consultant-Industries-1831/1411262533/": "2026-12-24",
     "https://careers.ey.com/ey/job/Dublin-2-FS-Business-Consulting-Strategy-and-Operations-Transformation-Senior-Consultant-Dublin/1410971333/": "2026-12-23",
     "https://careers.ey.com/ey/job/EY-Parthenon-Senior-Associate%2C-Strategy-&-Execution-048583/1376736533/": "2026-12-24",
     "https://careers.ey.com/ey/job/Eschborn-Frankfurt-%28Main%29-Senior-Kreditorenbuchhalter-%28wmd%29-HE-65760/1410911533/": "2026-12-23",
+    "https://careers.ey.com/ey/job/External-Audit-Manager%2C-Core-Audit-048583/696446801/": "2026-12-24",
     "https://careers.ey.com/ey/job/Goiania-Pessoa-Assessora-Tribut%C3%A1rio-S%C3%AAnior-Impostos-diretos%2C-Goi%C3%A2nia-1-GO-74215-170/1451233033/": "2026-12-23",
     "https://careers.ey.com/ey/job/Gurgaon-Controllership-Transformation-SAP-Senior-HR-122010/1451124433/": "2026-12-23",
     "https://careers.ey.com/ey/job/Gurugram-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1459693133/": "2026-12-22",
@@ -1260,6 +1292,8 @@
     "https://careers.ey.com/ey/job/Ho-Chi-Minh-City-Manager-Business-Transformation-%28Global-Financial-Services%29-HCMC-Office/855885201/": "2026-12-24",
     "https://careers.ey.com/ey/job/Ho-Chi-Minh-City-Senior-Consultant-Performance-Improvement-%28Global-Financial-Services%29-HCMC-Office/855884201/": "2026-12-24",
     "https://careers.ey.com/ey/job/Houston-Cyber-Operational-Technology-Senior-Manager-Consulting-TX-77010/1437770133/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Hyderabad-Consultant-Forensics-National-ASU-Forensics-Discovery-Hyderabad-500032/1441987233/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Hyderabad-Senior-Consultant-Business-Consulting-Risk-Internal-Audit-Financial-Services-Hyderabad-TG-500032/1460541833/": "2026-12-24",
     "https://careers.ey.com/ey/job/Islamabad-Indirect-Tax-Assistant-Manager-Nearshore%2C-Pakistan-KSA-VAT-experience-required-44000/1459597433/": "2026-12-22",
     "https://careers.ey.com/ey/job/Johannesburg-AI-Solution-Engineer-GP-2146/1460323733/": "2026-12-24",
     "https://careers.ey.com/ey/job/Johannesburg-Applications-Integration-Architect-%28Contract%29-GP-2146/1460176233/": "2026-12-24",
@@ -1267,10 +1301,13 @@
     "https://careers.ey.com/ey/job/Johannesburg-Infrastructure-Cloud-Architect-Contract-GP-2146/1460174933/": "2026-12-24",
     "https://careers.ey.com/ey/job/Johannesburg-Senior-Enterprise-Architect-Architecture-Lead-Contract-GP-2146/1460176633/": "2026-12-24",
     "https://careers.ey.com/ey/job/Karachi-Tax-Technology-and-Transformation-Manager-Pakistan-75600/1410716433/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Katowice-Senior-Data-Engineer-with-Snowflake-%C5%9Al%C4%85s-40-202/1451717733/": "2026-12-24",
     "https://careers.ey.com/ey/job/Katowice-Senior-Digital-Identity-&-Privileged-Access-Management-Consultant-%C5%9Al%C4%85s-40-202/1460221833/": "2026-12-24",
     "https://careers.ey.com/ey/job/Kingston%2C-Georgetown-GUY-Assurance-Client-Serving-Associate/1460280333/": "2026-12-24",
     "https://careers.ey.com/ey/job/Kingston%2C-Georgetown-GUY-Assurance-Senior/1460279733/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Kochi-CBS-BMC-Brand-AND-Marketing-Supervising-Associate-Lead-Strategic-Communications-Designer-KL-682313/1460619133/": "2026-12-24",
     "https://careers.ey.com/ey/job/Kochi-CBS-BMC-Brand-and-Marketing-Assistant-Director-Marketing-Program-Manager-Nordics-KL-682313/1460080733/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Kochi-CBS-BMC-Brand-and-Marketing-Creative-Services-Art-Supervising-Associate-Art-Director-KL-682313/1437086933/": "2026-12-24",
     "https://careers.ey.com/ey/job/Kochi-Senior-Developer-Technical-Lead-MS-SQL-Databricks-Power-Platform-KL-682313/1460056233/": "2026-12-24",
     "https://careers.ey.com/ey/job/Kochi-TechOps-MM-Senior-KL-682313/1459599233/": "2026-12-22",
     "https://careers.ey.com/ey/job/Kolkata-Associate-SaT-GOV-SaT-TCF-Infrastructure-Advisory-Kolkata-WB-700016/1460061133/": "2026-12-24",
@@ -1281,6 +1318,12 @@
     "https://careers.ey.com/ey/job/Lille-Gestionnaire-Paie-Centre-Op%C3%A9rationnel-d&apos;Excellence-Lille-HF-59800/1410844233/": "2026-12-24",
     "https://careers.ey.com/ey/job/Lille-Superviseur-Paie-Centre-Op%C3%A9rationnel-d&apos;Excellence-Lille-HF-59800/1410843833/": "2026-12-24",
     "https://careers.ey.com/ey/job/Lima-Senior-Contable-15073/1460033233/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Lisbon-Manager-EY-Parthenon-%28Corporate-Strategy%29-Lisb-1349-066/1411363933/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Lisbon-Senior-Consultant-Data-Governance-LisboaPorto-Lisb-1349-066/1451607733/": "2026-12-24",
+    "https://careers.ey.com/ey/job/London-Senior-Consultant%28Manager%29-EY-Parthenon-Life-Sciences-Pricing-and-Market-Access-Strategy%2C-London-SE1-2AF/1441856633/": "2026-12-24",
+    "https://careers.ey.com/ey/job/London-Senior-Manager-UKUS-Global-Mobility-Tax-London-SE1-2AF/1411425933/": "2026-12-24",
+    "https://careers.ey.com/ey/job/London-Senior-Tax-Advisor-Employment-Tax-LondonBirmingham-SE1-2AF/1410435733/": "2026-12-24",
+    "https://careers.ey.com/ey/job/London-US-Tax-Senior%2C-Hedge-Fund-1-E14-5EY/1460600133/": "2026-12-24",
     "https://careers.ey.com/ey/job/Luxembourg-Audit-Manager-Wealth-&-Asset-Management-November-2026-L-1855/1400134233/": "2026-12-23",
     "https://careers.ey.com/ey/job/Luxembourg-Facilities-Associate-L-1855/1459695833/": "2026-12-22",
     "https://careers.ey.com/ey/job/M%C3%BCnchen-EY-Parthenon-Manager-Strategy-Life-Science-MedTech-%28wmd%29-BY-80636/1421333933/": "2026-12-23",
@@ -1290,13 +1333,17 @@
     "https://careers.ey.com/ey/job/Melbourne-Consultant-Financial-Services-Advanced-Security-Centre-VIC-3000/1459555333/": "2026-12-22",
     "https://careers.ey.com/ey/job/Melbourne-EY-Parthenon-Consultant-Strategy-and-Execution-Deal-Technology-VIC-3000/1459542033/": "2026-12-22",
     "https://careers.ey.com/ey/job/Miguel-Hidalgo-Policy%2C-Risk%2C-and-Control-%28PRC%29-Methodology-Specialist-EY-GDS-11520/1451344133/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Milano-Cyber-Security-Senior-Consultant-Security-Strategy-&-Governance-20123/1411283233/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Milano-Senior-Tax-Consultant-Global-Mobility-Milano-20123/1415358033/": "2026-12-24",
     "https://careers.ey.com/ey/job/Msida-Business-Analyst-MSD-1751/1460145433/": "2026-12-24",
     "https://careers.ey.com/ey/job/Mumbai-Analyst-TAX-AMI-TAX-Indirect-Tax-Core-Mumbai-MH-400028/1459864733/": "2026-12-22",
     "https://careers.ey.com/ey/job/Mumbai-Assistant-Manager-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Mumbai-MH-400028/1451039433/": "2026-12-23",
     "https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Digital-Risk-Pune-MH-400028/1421475733/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Mumbai-Associate-SaT-TMT-SaT-TCF-Financial-Diligence-Mumbai-MH-400028/1460453633/": "2026-12-24",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1459656333/": "2026-12-22",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1451291233/": "2026-12-23",
     "https://careers.ey.com/ey/job/Mumbai-Consultant-TAX-National-TAX-ITTS-Advisory-Mumbai-MH-400028/1460060533/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Mumbai-Consultant-TAX-National-TAX-Other-Other-Services-Mumbai-MH-400028/1460525533/": "2026-12-24",
     "https://careers.ey.com/ey/job/Mumbai-Executive-Assurance-National-ASU-Audit-Audit-Services-Mumbai-MH-400028/1447417933/": "2026-12-23",
     "https://careers.ey.com/ey/job/Mumbai-Executive-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Mumbai-MH-400028/1460438633/": "2026-12-23",
     "https://careers.ey.com/ey/job/Mumbai-Industrial-Trainee-Business-Consulting-Risk-National-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1451051833/": "2026-12-23",
@@ -1313,19 +1360,27 @@
     "https://careers.ey.com/ey/job/Mumbai-Project-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1459907733/": "2026-12-22",
     "https://careers.ey.com/ey/job/Mumbai-Senior-Associate-TAX-National-TAX-Indirect-Tax-Core-Mumbai-MH-400028/1460059733/": "2026-12-24",
     "https://careers.ey.com/ey/job/Mumbai-Senior-Associate-TAX-National-TAX-Indirect-Tax-Core-Mumbai-MH-400028/1460060633/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Mumbai-Senior-Consultant-Business-Consulting-Risk-Compliance-and-Technology-Transformation-Mumbai-MH-400028/1460545233/": "2026-12-24",
     "https://careers.ey.com/ey/job/Mumbai-Senior-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1459647133/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Mumbai-Senior-Manager-Markets-FS-CBS-C&I-BD-&-CE-Leadership-Mumbai-MH-400028/1451924533/": "2026-12-24",
     "https://careers.ey.com/ey/job/Nantes-Consultants-exp%C3%A9riment%C3%A9s-Expertise-Comptable-et-Financi%C3%A8re-NantesRennes-HF-44000/1410845633/": "2026-12-24",
+    "https://careers.ey.com/ey/job/New-Delhi-Analyst-TAX-AMI-TAX-Indirect-Tax-Core-New-Delhi-Nati-110037/1451504833/": "2026-12-24",
     "https://careers.ey.com/ey/job/New-Delhi-Associate-Analyst-TAX-TMT-TAX-Indirect-Tax-Core-New-Delhi-Nati-110037/1460061933/": "2026-12-24",
     "https://careers.ey.com/ey/job/New-Delhi-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-New-Delhi-Nati-110037/1459582933/": "2026-12-22",
     "https://careers.ey.com/ey/job/Noida-FAAS-MS-Financial-Reporting_Senior-UP-201301/1444324433/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Noida-FAAS-Senior-UP-201301/1403795933/": "2026-12-24",
     "https://careers.ey.com/ey/job/Noida-GRC-SAP-Controls-ITAC-Senior-UP-201301/1414771733/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Noida-Microsoft-Pure-AI-Senior-Manager-UP-201301/1411297633/": "2026-12-24",
     "https://careers.ey.com/ey/job/Noida-SAP-DRC-Senior-UP-201301/1451181233/": "2026-12-23",
     "https://careers.ey.com/ey/job/Noida-Tech-S-And-T-Cloud-Enginering-Specialist-API-ISR-Manager-GDSF02-UP-201301/1424165933/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Noida-Tech-S-and-T-Enterprise-Architect-Commercial-Sector-Architecture-Senior-manager-GDSF04-UP-201301/1411240133/": "2026-12-24",
     "https://careers.ey.com/ey/job/Noida-Tech-S-and-T-Wintel-Platform-and-Migration-Specialist-ISR-Manager-GDSF02-UP-201301/1424263933/": "2026-12-23",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultant-Senior-en-Transformation-RH-HF-%28Paris%29-92037/1410848433/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-ManagerSenior-Manager-Transaction-Services-EY-Parthenon-FH-Paris-92037/1411123333/": "2026-12-24",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Senior-et-Manager-Data-Modeler-%28HF%29-92037/1411042933/": "2026-12-23",
     "https://careers.ey.com/ey/job/Puerto-La-Cruz-VEN-Pto_-La-Cruz-Assurance-Audit-Services-Senior-Anzo/1451254933/": "2026-12-24",
     "https://careers.ey.com/ey/job/Pune-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Pune-MH-411001/1459665733/": "2026-12-22",
+    "https://careers.ey.com/ey/job/Pune-TechOps-DE-CloudOpsAMS-SAP-FICO-Group-Reporting-Senior-MH-411014/1452367933/": "2026-12-24",
     "https://careers.ey.com/ey/job/Pune-TechOps-SAP-MM-Senior-MH-411014/1459594533/": "2026-12-22",
     "https://careers.ey.com/ey/job/Putul-Asistente-de-auditor%C3%ADa-GU/1456957133/": "2026-12-24",
     "https://careers.ey.com/ey/job/S%C3%A3o-Paulo-JK-Cloud-Analyst-Microsoft-Azure-SP-04543-011/1459903533/": "2026-12-22",
@@ -1342,11 +1397,16 @@
     "https://careers.ey.com/ey/job/Sydney-Business-Development-Director-NSW-2000/1410655833/": "2026-12-23",
     "https://careers.ey.com/ey/job/Taguig-DIPAM-Senior-Operations-and-Engineering-%28Okta%29-1634/1451053733/": "2026-12-23",
     "https://careers.ey.com/ey/job/Taguig-GDS-Consulting-Digital-Engineering-Azure-Cloud-Engineering-&-DevOps-Senior-1634/1421354133/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Taguig-GDS-Consulting-MS-Dynamics-Senior-Manager-1634/1165000401/": "2026-12-24",
     "https://careers.ey.com/ey/job/Taguig-GDS-Consulting-TECHOPS-SAP-CPI-Senior-Consultant-1634/1460065433/": "2026-12-24",
     "https://careers.ey.com/ey/job/Taguig-GDS-Consulting-TECHOPS-SAP-EWM-Senior-Consultant-1634/1460065633/": "2026-12-24",
     "https://careers.ey.com/ey/job/Tel-Aviv-US-Transaction-Tax-Manager-6706703/1371331033/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Toronto-EY-Law-Employment-Lawyer-Toronto-ON-M5H-0B3/1216304801/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Trivandrum-TechOps-DE-_NET-Manager-KL-695581/1413277933/": "2026-12-24",
+    "https://careers.ey.com/ey/job/Vancouver-EY-Law-Employment-Lawyer%2C-Senior-Associate-Vancouver-Brit-V6E-4E5/1270427201/": "2026-12-24",
     "https://careers.ey.com/ey/job/Vienna-Consultant-SIEM%2C-SOC-&-MDR-%28wmd%29-1220/1410713133/": "2026-12-23",
     "https://careers.ey.com/ey/job/Vilnius-Digital-Business-Platforms-Microsoft-Consultant-LT-11341/1421259033/": "2026-12-23",
+    "https://careers.ey.com/ey/job/Warszawa-Business-Development-Manager_ka-00-124/1291614101/": "2026-12-24",
     "https://careers.ey.com/ey/job/Warszawa-Samodzielny_a-Ksi%C4%99gowy_a-00-124/1420819433/": "2026-12-22",
     "https://careers.ey.com/ey/job/Wellington-Power-Platform-Techno-Functional-Consultant-Technology-Consulting-6011/1411045133/": "2026-12-23",
     "https://careers.ey.com/ey/job/Wroc%C5%82aw-Automation-Test-Lead-%28Assistant-Director%29-DS-50-086/1460218033/": "2026-12-24",
@@ -1395,6 +1455,7 @@
     "163237": "2026-12-24",
     "163260": "2026-12-24",
     "163383": "2026-12-22",
+    "163410": "2026-12-24",
     "163424": "2026-12-24",
     "163449": "2026-12-24",
     "163454": "2026-12-22",
@@ -1412,6 +1473,8 @@
     "163792": "2026-12-24",
     "163806": "2026-12-24",
     "163819": "2026-12-24",
+    "163820": "2026-12-24",
+    "163821": "2026-12-24",
     "163827": "2026-12-24",
     "163828": "2026-12-24",
     "163829": "2026-12-24",
@@ -1447,8 +1510,11 @@
     "164097": "2026-12-24",
     "164100": "2026-12-24",
     "164135": "2026-12-24",
+    "164145": "2026-12-24",
     "164148": "2026-12-23",
+    "164149": "2026-12-24",
     "164156": "2026-12-24",
+    "164167": "2026-12-24",
     "164245": "2026-12-24",
     "164252": "2026-12-24",
     "164262": "2026-12-24",
@@ -1475,6 +1541,7 @@
     "164381": "2026-12-24",
     "164389": "2026-12-24",
     "164415": "2026-12-23",
+    "164419": "2026-12-24",
     "164432": "2026-12-23",
     "164435": "2026-12-23",
     "164438": "2026-12-24",
@@ -1621,6 +1688,8 @@
     "355058": "2026-12-23",
     "355060": "2026-12-23",
     "355080": "2026-12-24",
+    "355081": "2026-12-24",
+    "355085": "2026-12-24",
     "355086": "2026-12-24",
     "355093": "2026-12-24",
     "355094": "2026-12-24",
@@ -1646,6 +1715,7 @@
     "355208": "2026-12-24",
     "355217": "2026-12-24",
     "355225": "2026-12-24",
+    "355239": "2026-12-24",
     "355261": "2026-12-24",
     "355270": "2026-12-24",
     "355271": "2026-12-24",
@@ -1662,14 +1732,15 @@
     "355370": "2026-12-24",
     "355374": "2026-12-24",
     "355380": "2026-12-24",
-    "355385": "2026-12-24"
+    "355385": "2026-12-24",
+    "355401": "2026-12-24"
    },
    "started": "2026-12-22"
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
+   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "446716096811": "2026-12-24",
     "446717672570": "2026-12-24",
@@ -1802,7 +1873,7 @@
   },
   "https://careers.se.com/jobs": {
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 6
+   "fails": 7
   },
   "https://careers.smartrecruiters.com/BoschGroup": {
    "count": 1000,
@@ -2878,7 +2949,28 @@
     "744000168809014": "2026-12-24",
     "744000168809989": "2026-12-24",
     "744000168830326": "2026-12-24",
-    "744000168840149": "2026-12-24"
+    "744000168840149": "2026-12-24",
+    "744000168851189": "2026-12-24",
+    "744000168851469": "2026-12-24",
+    "744000168851519": "2026-12-24",
+    "744000168852369": "2026-12-24",
+    "744000168852409": "2026-12-24",
+    "744000168852929": "2026-12-24",
+    "744000168853209": "2026-12-24",
+    "744000168853259": "2026-12-24",
+    "744000168854089": "2026-12-24",
+    "744000168854469": "2026-12-24",
+    "744000168854819": "2026-12-24",
+    "744000168855169": "2026-12-24",
+    "744000168856219": "2026-12-24",
+    "744000168856309": "2026-12-24",
+    "744000168856449": "2026-12-24",
+    "744000168857139": "2026-12-24",
+    "744000168857179": "2026-12-24",
+    "744000168857529": "2026-12-24",
+    "744000168858279": "2026-12-24",
+    "744000168859949": "2026-12-24",
+    "744000168860489": "2026-12-24"
    },
    "started": "2026-12-22"
   },
@@ -3131,7 +3223,7 @@
    "started": "2026-12-22"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 433,
+   "count": 428,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-24",
@@ -3580,7 +3672,9 @@
     "744000168799269": "2026-12-24",
     "744000168799319": "2026-12-24",
     "744000168803953": "2026-12-24",
-    "744000168811989": "2026-12-24"
+    "744000168811989": "2026-12-24",
+    "744000168853459": "2026-12-24",
+    "744000168857269": "2026-12-24"
    },
    "started": "2026-12-22"
   },
@@ -3658,6 +3752,7 @@
     "25015837": "2026-12-24",
     "25016220": "2026-12-24",
     "25016557": "2026-12-24",
+    "25016744": "2026-12-24",
     "25016970": "2026-12-23",
     "25017157": "2026-12-24",
     "25017663": "2026-12-24",
@@ -3734,6 +3829,7 @@
     "25021009": "2026-12-24",
     "25021012": "2026-12-24",
     "25021018": "2026-12-24",
+    "25021022": "2026-12-24",
     "25021023": "2026-12-24",
     "25021037": "2026-12-24",
     "25021038": "2026-12-24",
@@ -3870,6 +3966,7 @@
     "84907": "2026-12-24",
     "84919": "2026-12-24",
     "84937": "2026-12-24",
+    "84948": "2026-12-24",
     "84968": "2026-12-23",
     "84969": "2026-12-24",
     "84992": "2026-12-24",
@@ -3965,9 +4062,12 @@
     "166724_GS_MID_CAREER": "2026-12-22",
     "170572_GS_MID_CAREER": "2026-12-23",
     "173119_GS_MID_CAREER": "2026-12-24",
+    "173599_GS_EARLY_CAREER": "2026-12-24",
+    "173600_GS_EARLY_CAREER": "2026-12-24",
     "174505_GS_EARLY_CAREER": "2026-12-24",
     "175552_GS_MID_CAREER": "2026-12-24",
     "175712_GS_MID_CAREER": "2026-12-22",
+    "176582_GS_EARLY_CAREER": "2026-12-24",
     "176743_GS_MID_CAREER": "2026-12-24",
     "177383_GS_MID_CAREER": "2026-12-24",
     "177540_GS_MID_CAREER": "2026-12-24",
@@ -3976,6 +4076,7 @@
     "179357_GS_MID_CAREER": "2026-12-24",
     "179496_GS_MID_CAREER": "2026-12-24",
     "179692_GS_MID_CAREER": "2026-12-24",
+    "179950_GS_EARLY_CAREER": "2026-12-24",
     "180186_GS_MID_CAREER": "2026-12-23",
     "180899_GS_MID_CAREER": "2026-12-24",
     "180909_GS_MID_CAREER": "2026-12-24",
@@ -4068,7 +4169,9 @@
     "191877_GS_MID_CAREER": "2026-12-24",
     "191948_GS_MID_CAREER": "2026-12-24",
     "191958_GS_MID_CAREER": "2026-12-24",
+    "191963_GS_MID_CAREER": "2026-12-24",
     "192017_GS_MID_CAREER": "2026-12-24",
+    "192019_GS_EARLY_CAREER": "2026-12-24",
     "192040_GS_NOTICE_OF_FILING_LCA": "2026-12-24",
     "192041_GS_NOTICE_OF_FILING_LCA": "2026-12-24",
     "192054_GS_MID_CAREER": "2026-12-24",
@@ -4080,7 +4183,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 301,
+   "count": 298,
    "fails": 0,
    "seen": {
     "3317368": "2026-12-24",
@@ -4158,6 +4261,7 @@
     "8131828": "2026-12-24",
     "8131995": "2026-12-24",
     "8138698": "2026-12-24",
+    "8152509": "2026-12-24",
     "8163601": "2026-12-24",
     "8163672": "2026-12-24",
     "8166587": "2026-12-24",
@@ -5607,7 +5711,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/cloudflare": {
-   "count": 543,
+   "count": 544,
    "fails": 0,
    "seen": {
     "5390243": "2026-12-24",
@@ -6174,7 +6278,8 @@
     "8508389": "2026-12-24",
     "8510090": "2026-12-24",
     "8510106": "2026-12-24",
-    "8510561": "2026-12-24"
+    "8510561": "2026-12-24",
+    "8510984": "2026-12-24"
    },
    "started": "2026-12-22"
   },
@@ -6465,6 +6570,7 @@
     "5505587008": "2026-12-24",
     "5509671008": "2026-12-24",
     "5511430008": "2026-12-24",
+    "5513527008": "2026-12-24",
     "5513703008": "2026-12-24",
     "5514724008": "2026-12-24",
     "5515731008": "2026-12-24",
@@ -6474,7 +6580,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/databricks": {
-   "count": 721,
+   "count": 723,
    "fails": 0,
    "seen": {
     "4513122002": "2026-12-24",
@@ -6624,6 +6730,7 @@
     "8403943002": "2026-12-24",
     "8407869002": "2026-12-24",
     "8407875002": "2026-12-24",
+    "8407883002": "2026-12-24",
     "8407895002": "2026-12-24",
     "8407913002": "2026-12-24",
     "8407917002": "2026-12-24",
@@ -6959,7 +7066,7 @@
     "8874896002": "2026-12-23",
     "8874900002": "2026-12-24",
     "8874902002": "2026-12-24",
-    "8876613002": "2026-12-23",
+    "8876613002": "2026-12-24",
     "8876675002": "2026-12-24",
     "8876680002": "2026-12-24",
     "8878066002": "2026-12-24",
@@ -7146,6 +7253,7 @@
     "8960967002": "2026-12-24",
     "8960976002": "2026-12-24",
     "8961261002": "2026-12-24",
+    "8963292002": "2026-12-24",
     "8963388002": "2026-12-24",
     "8963506002": "2026-12-24",
     "8964086002": "2026-12-24",
@@ -7194,6 +7302,7 @@
     "8980150002": "2026-12-24",
     "8980152002": "2026-12-24",
     "8980913002": "2026-12-24",
+    "8982361002": "2026-12-24",
     "8982504002": "2026-12-24",
     "8982611002": "2026-12-24",
     "8982643002": "2026-12-24",
@@ -8686,7 +8795,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/gitlab": {
-   "count": 241,
+   "count": 243,
    "fails": 0,
    "seen": {
     "8478405002": "2026-12-24",
@@ -8902,6 +9011,8 @@
     "8985127002": "2026-12-24",
     "8986265002": "2026-12-24",
     "8986627002": "2026-12-24",
+    "8986983002": "2026-12-24",
+    "8987043002": "2026-12-24",
     "8987314002": "2026-12-24",
     "8987324002": "2026-12-24",
     "8987667002": "2026-12-24",
@@ -8934,7 +9045,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
-   "count": 110,
+   "count": 111,
    "fails": 0,
    "seen": {
     "4006731005": "2026-12-24",
@@ -9049,7 +9160,8 @@
     "4765705005": "2026-12-24",
     "4765706005": "2026-12-24",
     "4765721005": "2026-12-24",
-    "4765734005": "2026-12-24"
+    "4765734005": "2026-12-24",
+    "4766971005": "2026-12-24"
    },
    "started": "2026-12-22"
   },
@@ -9069,7 +9181,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/harnessinc": {
-   "count": 58,
+   "count": 59,
    "fails": 0,
    "seen": {
     "4587663007": "2026-12-24",
@@ -9128,6 +9240,7 @@
     "5323935007": "2026-12-24",
     "5324142007": "2026-12-24",
     "5324184007": "2026-12-24",
+    "5324666007": "2026-12-24",
     "5328232007": "2026-12-24",
     "5330604007": "2026-12-24",
     "5333985007": "2026-12-24"
@@ -10004,6 +10117,7 @@
     "8500534": "2026-12-24",
     "8500971": "2026-12-24",
     "8501248": "2026-12-24",
+    "8507403": "2026-12-24",
     "8507425": "2026-12-24",
     "8511228": "2026-12-24",
     "8511249": "2026-12-24"
@@ -10011,7 +10125,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 328,
+   "count": 326,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-24",
@@ -10544,7 +10658,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited": {
-   "count": 23,
+   "count": 21,
    "fails": 0,
    "seen": {
     "4694507005": "2026-12-24",
@@ -10986,7 +11100,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/rubrik": {
-   "count": 235,
+   "count": 236,
    "fails": 0,
    "seen": {
     "2146030": "2026-12-24",
@@ -11235,13 +11349,14 @@
     "8500724": "2026-12-24",
     "8500726": "2026-12-24",
     "8501230": "2026-12-24",
+    "8506024": "2026-12-24",
     "8506566": "2026-12-24",
     "8507498": "2026-12-24"
    },
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/scaleai": {
-   "count": 147,
+   "count": 146,
    "fails": 0,
    "seen": {
     "4282118005": "2026-12-24",
@@ -11399,7 +11514,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/stripe": {
-   "count": 726,
+   "count": 725,
    "fails": 0,
    "seen": {
     "5416444": "2026-12-24",
@@ -12407,7 +12522,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/zscaler": {
-   "count": 320,
+   "count": 321,
    "fails": 0,
    "seen": {
     "4656399007": "2026-12-24",
@@ -12661,6 +12776,7 @@
     "5298605007": "2026-12-24",
     "5298611007": "2026-12-24",
     "5298619007": "2026-12-24",
+    "5298621007": "2026-12-24",
     "5298629007": "2026-12-24",
     "5298643007": "2026-12-24",
     "5301028007": "2026-12-24",
@@ -12743,6 +12859,7 @@
     "5328936007": "2026-12-24",
     "5329200007": "2026-12-24",
     "5330420007": "2026-12-24",
+    "5330774007": "2026-12-24",
     "5331427007": "2026-12-24",
     "5331429007": "2026-12-24",
     "5333748007": "2026-12-24"
@@ -12765,8 +12882,8 @@
     "114438049": "2026-12-24",
     "114438056": "2026-12-24",
     "114438069": "2026-12-24",
-    "114438082": "2026-12-23",
-    "114438087": "2026-12-23",
+    "114438082": "2026-12-24",
+    "114438087": "2026-12-24",
     "114438095": "2026-12-24",
     "114438102": "2026-12-24",
     "114438107": "2026-12-24",
@@ -12780,12 +12897,12 @@
     "114438204": "2026-12-24",
     "114438205": "2026-12-24",
     "114438207": "2026-12-24",
-    "114438209": "2026-12-23",
+    "114438209": "2026-12-24",
     "114438210": "2026-12-24",
     "114438211": "2026-12-24",
-    "114438212": "2026-12-23",
-    "114438216": "2026-12-23",
-    "114438218": "2026-12-23",
+    "114438212": "2026-12-24",
+    "114438216": "2026-12-24",
+    "114438218": "2026-12-24",
     "114438219": "2026-12-24",
     "114438225": "2026-12-24",
     "114438238": "2026-12-24",
@@ -14102,7 +14219,7 @@
    "started": "2026-12-22"
   },
   "https://jobs.ashbyhq.com/snowflake": {
-   "count": 399,
+   "count": 397,
    "fails": 0,
    "seen": {
     "040b1b19-1989-4f53-8020-371b4b164b14": "2026-12-24",
@@ -14526,7 +14643,7 @@
   },
   "https://jobs.booking.com": {
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 6
+   "fails": 7
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
@@ -14540,13 +14657,18 @@
    "fails": 0,
    "feed": "successfactors:[\"https://jobs.exxonmobil.com/search/\"]",
    "seen": {
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Alexander-Compressor-Mechanic-%28Bakken%29-ND-58831/1444207500/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Alexander-Flowback-Coordinator-%28Bakken%29-ND-58831/1444212500/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Alexander-Lease-Operator-%28Bakken%29-ND-58831/1444198100/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Antwerpen-Elektrisch-Technieker-Antwerpen-Raffinaderij-VAN-2030/1382986300/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Full-Stack-Web-Developer%28ASP_NET%2CC%29-KA-560066/1460219300/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-IGA-Developer-%28Full-Stack%29-KA-560066/1460215400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Software-System-Architect-KA-560066/1460580800/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Advanced-Mechanical-Integrity-Engineer-KA-560066/1388458500/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Application-Support-Engineer-OR-Platform-Administration-Engineer%28SQL%2CERStudio-&-Azure%29-KA-560066/1424065400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Business-Development-Manager-%28BDM%29-KA-560066/1387560500/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Business-Systems-specialist-KA-560066/1414434200/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Citizen-Data-Science-Specialist-KA-560066/1443957900/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contract-Analyst-KA-560066/1387907400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Manager-KA-560066/1387665800/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Cost-&-Schedule-Advisor-KA-560066/1460579600/": "2026-12-24",
@@ -14559,6 +14681,8 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-INH2026-SAP-System-Architect-KA-560066/1460581800/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lab-Quality-Advisor-KA-560066/1387679700/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lead-Data-Steward-KA-560066/1401905600/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Loss-Control-Advisor-KA-560066/1388479900/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Mechanical-Integrity-Engineer-KA-560066/1388456800/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Offshore-Installation-Engineer-Coordinator-KA-560066/1395802200/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Operations-Integrity-Advisor-Advanced-KA-560066/1460602200/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Print-Engineer-KA-560066/1460218000/": "2026-12-24",
@@ -14566,6 +14690,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Lifecycle-Manager-KA-560066/1402335200/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Controls-Advisor-Advanced-KA-560066/1460213600/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Management-Advisor-Advanced-KA-560066/1460585100/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-KA-560066/1453687700/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supplier-Development-Manager-KA-560066/1387656900/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Systems-Completion-Advisor-Advanced-KA-560066/1460579700/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Venture-Planning-Advisor-KA-560066/1404076500/": "2026-12-23",
@@ -14575,6 +14700,9 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Manufacturing-Process-Engineer-TX-77520/1460997800/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Manufacturing-Process-Engineer-TX-77520/1461052400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Baytown-Turnaround-First-Line-Supervisor-TX-77520/1461060800/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Budapest-Planning-&-Stewardship-Advisor-BU-1134/1380074700/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Budapest-Record-to-Report-Analyst-BU-1134/1380000600/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Fuels-Product-Supply-Scheduler-Capi-C1001ADA/1453793400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Buenos-Aires-Legal-Administrative-Assistant-Capi-C1107CBE/1460396500/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Chengdu-Marketing-Communications-Advisor-Associate-SC-610020/1418071600/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Ciudad-de-M%C3%A9xico-Field-Marketing-Advisor-Ciud-6600/1443522600/": "2026-12-24",
@@ -14586,9 +14714,13 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Gas-Trading-Analyst-LND/1379255600/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Machelen-Microscopy-&-Surface-Science-Specialist-VBR-1831/1460232300/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Technical-Sales-Engineer-Industrial-Lubricants-%28German-Speaking%29-Prah-13000/1422843800/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Products-Technology-Technologist-Associate-SH-200241/1434294800/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Research-Scientist-SH-200241/1443956500/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Value-Chain-Advisor-SH-200241/1460592800/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Internship-Trading-Analyst-%281H2027%29-98633/1432849900/": "2026-12-22",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Mechanical-Apprentice-Technician-%28WSDip%29-628498/1414008500/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Sales-Representative-Associate-98633/1453769900/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Market-Risk-Analyst-Petroleum-Products-and-Feedstocks-Markets-98633/1453707300/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Operator-98633/1453288500/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Completions-&-Well-Management-Research-Engineer-Advanced-TX-77389/1412363500/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-2027USH-Experienced-Reservoir-Simulation-Engineer-Advanced-TX-77389/1460694100/": "2026-12-24",
@@ -14600,12 +14732,17 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Litigation-Attorney-TX-77389/1415256000/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-North-America-Crude-&-Freight-TX-77389/1379604100/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Infrastructure-TX-77389/1379126000/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Representative-Polymers-Midwest-Territory-TX-77389/1453755300/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Senior-Tax-Planning-Advisor-TX-77389/1379657400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Surface-Science-&-Microscopy-Scientist-TX-77389/1388362400/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Upstream-Transactional-Attorney-TX-77389/1452553300/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Valuation-and-Structuring-Quant-Analyst%2C-Crude-and-Products-TX-77389/1379104000/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Tioga-Plant-Operator-%28Tioga%2C-ND%29-ND-58852/1444218300/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Media-Relations-Advisor-%28DC%29-DC-20006/1444034200/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Public-Policy-Advisor-DC-20006/1384904400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Washington-Senior-Writer%2C-Brief-Writer-DC-DC-20006/1423258300/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-IC&E-Technician-%28Bakken%29-ND-58801/1444224800/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Williston-Midstream-Operator-%28Bakken%29-ND-58801/1444231300/": "2026-12-24",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-ExtractionTailings-Area-Engineer-Kearl-AB-T6B-2T4/1460513400/": "2026-12-24",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Mine-Plant-Machinery-Engineer-Experienced-Kearl-AB-T6B-2T4/1443661800/": "2026-12-24",
     "https://jobs.exxonmobil.com/Imperial/job/Edmonton-Remediation-Portfolio-Manager-AB-T6B-2T4/1453540400/": "2026-12-24",
@@ -14615,7 +14752,7 @@
    "started": "2026-12-22"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 118,
+   "count": 117,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o0h7AfwI": "2026-12-24",
@@ -14685,6 +14822,7 @@
     "https://jobs.jobvite.com/nutanix/job/oUJ8Afw5": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/oUgFAfw9": "2026-12-23",
     "https://jobs.jobvite.com/nutanix/job/oUw7AfwR": "2026-12-24",
+    "https://jobs.jobvite.com/nutanix/job/oVq9BfwP": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/oWxcBfw0": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/oXCVAfwO": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/oXr5AfwN": "2026-12-24",
@@ -14718,6 +14856,7 @@
     "https://jobs.jobvite.com/nutanix/job/ojY3AfwE": "2026-12-23",
     "https://jobs.jobvite.com/nutanix/job/ojw8Afwh": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/ok15AfwK": "2026-12-24",
+    "https://jobs.jobvite.com/nutanix/job/okxeBfwq": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/olfIAfwC": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/omOeBfwJ": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/omPOAfwj": "2026-12-24",
@@ -14812,7 +14951,7 @@
    "started": "2026-12-22"
   },
   "https://jobs.lever.co/meesho": {
-   "count": 63,
+   "count": 64,
    "fails": 0,
    "seen": {
     "00ce22b9-5185-4b21-a3c0-172a3fd74a30": "2026-12-24",
@@ -14875,6 +15014,7 @@
     "e184b67a-5aad-4a55-b27d-9d9c1ee4f83b": "2026-12-24",
     "e403c75f-4646-41fc-9161-90d2899910ef": "2026-12-24",
     "e76198e4-cf6f-44c4-94bc-5cddca50ecf2": "2026-12-24",
+    "e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a": "2026-12-24",
     "f12e4cf1-b3e2-42b1-aa11-828b1f250345": "2026-12-24",
     "f46dc6f7-f812-4b36-b1fe-bcb93de75b18": "2026-12-24",
     "f4e2e8e1-6863-4fe0-85fb-7840189cad3f": "2026-12-24"
@@ -14882,7 +15022,7 @@
    "started": "2026-12-22"
   },
   "https://jobs.lever.co/mindtickle": {
-   "count": 18,
+   "count": 17,
    "fails": 0,
    "seen": {
     "166a3fea-6a19-48da-9a7d-bbff7d3c2f95": "2026-12-24",
@@ -15316,7 +15456,7 @@
    "started": "2026-12-22"
   },
   "https://jobs.lever.co/paytm": {
-   "count": 186,
+   "count": 188,
    "fails": 0,
    "seen": {
     "0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-24",
@@ -15378,6 +15518,7 @@
     "529b3b9f-626e-4c9b-88a4-9e9e3e657ede": "2026-12-24",
     "536dfd25-8537-4e2c-854a-6ccbfd471983": "2026-12-24",
     "53b29559-bfbc-4e37-a0ab-a4dd71f9547b": "2026-12-24",
+    "54bf71dc-4496-4d3d-a6db-24d7e71f54b9": "2026-12-24",
     "552abb0b-e76d-4902-aedb-ca2290536744": "2026-12-24",
     "552ba2c8-ffb8-4342-8d8c-ca1903800a68": "2026-12-24",
     "572e7bf8-6a5b-4393-b550-f66fa409fb02": "2026-12-24",
@@ -15492,6 +15633,7 @@
     "e5145511-6cbd-4168-a5ad-24bc925487db": "2026-12-24",
     "e78736f2-8d5a-49bb-88da-4cc5a6561d18": "2026-12-24",
     "ea2de02e-b33d-44df-af5f-04867b4a59c6": "2026-12-24",
+    "ebb76d2d-56a4-44b1-ad2d-861bf926ce49": "2026-12-24",
     "eed163b7-ae30-4d74-93e7-45823e0b0cc4": "2026-12-24",
     "efb90c4a-4278-435c-bee3-b0c637c36d46": "2026-12-24",
     "f116beef-d2f5-42f3-b706-cbbc67df6ba7": "2026-12-24",
@@ -15634,12 +15776,21 @@
     "744000168836613": "2026-12-24",
     "744000168836852": "2026-12-24",
     "744000168839011": "2026-12-24",
-    "744000168839726": "2026-12-24"
+    "744000168839726": "2026-12-24",
+    "744000168841910": "2026-12-24",
+    "744000168844359": "2026-12-24",
+    "744000168851269": "2026-12-24",
+    "744000168851289": "2026-12-24",
+    "744000168851349": "2026-12-24",
+    "744000168851359": "2026-12-24",
+    "744000168855074": "2026-12-24",
+    "744000168855390": "2026-12-24",
+    "744000168856969": "2026-12-24"
    },
    "started": "2026-12-22"
   },
   "https://jobs.smartrecruiters.com/PHONEPELIMITED": {
-   "count": 185,
+   "count": 186,
    "fails": 0,
    "seen": {
     "1000000000001173": "2026-12-24",
@@ -15830,7 +15981,8 @@
     "1000000000009046": "2026-12-24",
     "1000000000009069": "2026-12-24",
     "1000000000009119": "2026-12-24",
-    "1000000000009125": "2026-12-24"
+    "1000000000009125": "2026-12-24",
+    "1000000000009154": "2026-12-24"
    },
    "started": "2026-12-22"
   },
@@ -15958,7 +16110,7 @@
    "started": "2026-12-22"
   },
   "https://jobs.smartrecruiters.com/grab": {
-   "count": 417,
+   "count": 416,
    "fails": 0,
    "seen": {
     "744000077845625": "2026-12-24",
@@ -16386,7 +16538,7 @@
    "started": "2026-12-22"
   },
   "https://jobs.smartrecruiters.com/swiggy": {
-   "count": 133,
+   "count": 130,
    "fails": 0,
    "seen": {
     "6000000001295490": "2026-12-24",
@@ -16540,6 +16692,7 @@
    "fails": 0,
    "feed": "oracle:[\"iaziqy.fa.ocs.oraclecloud.com\", \"CX_1\"]",
    "seen": {
+    "152014": "2026-12-24",
     "159797": "2026-12-24",
     "160392": "2026-12-24",
     "300125": "2026-12-24",
@@ -16632,6 +16785,7 @@
     "306428": "2026-12-24",
     "306434": "2026-12-24",
     "306519": "2026-12-24",
+    "306574": "2026-12-24",
     "306658": "2026-12-24",
     "306681": "2026-12-24",
     "306687": "2026-12-24",
@@ -16666,7 +16820,8 @@
     "306931": "2026-12-24",
     "306932": "2026-12-24",
     "306943": "2026-12-24",
-    "306964": "2026-12-24"
+    "306964": "2026-12-24",
+    "307046": "2026-12-24"
    },
    "started": "2026-12-22"
   },
@@ -16678,7 +16833,8 @@
   },
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
-   "fails": 0,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "fails": 1,
    "seen": {
     "210571410": "2026-12-24",
     "210699495": "2026-12-24",
@@ -17039,7 +17195,7 @@
    "started": "2026-12-22"
   },
   "https://quant.dolatcapital.com/careers/": {
-   "count": 1,
+   "count": 0,
    "fails": 0,
    "seen": {
     "https://quant.dolatcapital.com/careers/quantitative-researcher/": "2026-12-24"
@@ -17063,6 +17219,7 @@
     "LOWEUSJR02651552EXTERNALENIN": "2026-12-24",
     "LOWEUSJR02660102EXTERNALENIN": "2026-12-24",
     "LOWEUSJR02671852EXTERNALENIN": "2026-12-24",
+    "LOWEUSJR02672651EXTERNALENIN": "2026-12-24",
     "LOWEUSJR02674584EXTERNALENIN": "2026-12-24",
     "LOWEUSJR02674614EXTERNALENIN": "2026-12-24",
     "LOWEUSJR02674661EXTERNALENIN": "2026-12-24",
@@ -17368,7 +17525,12 @@
     "10636330": "2026-12-24",
     "10636346": "2026-12-23",
     "10636347": "2026-12-23",
+    "10636350": "2026-12-24",
     "10636351": "2026-12-24",
+    "10636352": "2026-12-24",
+    "10636353": "2026-12-24",
+    "10636354": "2026-12-24",
+    "10636355": "2026-12-24",
     "10636370": "2026-12-24",
     "10636372": "2026-12-23",
     "10636378": "2026-12-24",
@@ -17450,6 +17612,7 @@
     "10637042": "2026-12-24",
     "10637047": "2026-12-24",
     "10637054": "2026-12-24",
+    "10637061": "2026-12-24",
     "10637063": "2026-12-24",
     "10637064": "2026-12-24",
     "10637077": "2026-12-24",
@@ -17459,10 +17622,21 @@
     "10637092": "2026-12-24",
     "10637110": "2026-12-24",
     "10637111": "2026-12-24",
+    "10637118": "2026-12-24",
+    "10637136": "2026-12-24",
     "10637137": "2026-12-24",
     "10637138": "2026-12-24",
     "10637142": "2026-12-24",
-    "10637144": "2026-12-24"
+    "10637144": "2026-12-24",
+    "10637150": "2026-12-24",
+    "10637151": "2026-12-24",
+    "10637152": "2026-12-24",
+    "10637153": "2026-12-24",
+    "10637157": "2026-12-24",
+    "10637167": "2026-12-24",
+    "10637186": "2026-12-24",
+    "10637190": "2026-12-24",
+    "10637195": "2026-12-24"
    },
    "started": "2026-12-22"
   },
@@ -17775,6 +17949,7 @@
    "count": 60,
    "fails": 0,
    "seen": {
+    "100516774587310790": "2026-12-24",
     "100654350979736262": "2026-12-23",
     "101065568328524486": "2026-12-24",
     "102508127584166598": "2026-12-23",
@@ -17788,6 +17963,8 @@
     "105182139862917830": "2026-12-24",
     "105327618995167942": "2026-12-23",
     "106026564793049798": "2026-12-23",
+    "106173212156404422": "2026-12-24",
+    "106775744528425670": "2026-12-24",
     "106950154560381638": "2026-12-24",
     "107535438343742150": "2026-12-23",
     "108599765599429318": "2026-12-23",
@@ -17798,9 +17975,12 @@
     "109802287722832582": "2026-12-23",
     "110099499459715782": "2026-12-23",
     "110283873815798470": "2026-12-24",
+    "110286485155914438": "2026-12-24",
     "110842425722708678": "2026-12-24",
     "111313016699396806": "2026-12-24",
+    "111701556620862150": "2026-12-24",
     "111823533692068550": "2026-12-23",
+    "112338723609158342": "2026-12-24",
     "112850133955027654": "2026-12-23",
     "112918647273333446": "2026-12-23",
     "113411228482577094": "2026-12-23",
@@ -17811,6 +17991,7 @@
     "114470814094369478": "2026-12-23",
     "114576367210635974": "2026-12-24",
     "115033764047790790": "2026-12-23",
+    "115745891100304070": "2026-12-24",
     "115913373350011590": "2026-12-23",
     "115922169443033798": "2026-12-23",
     "115957353815122630": "2026-12-23",
@@ -17836,6 +18017,7 @@
     "122774325907333830": "2026-12-23",
     "122879879023600326": "2026-12-24",
     "122954989411672774": "2026-12-23",
+    "123096946670740166": "2026-12-24",
     "123438774527894214": "2026-12-23",
     "123752547658670790": "2026-12-23",
     "125976103767417542": "2026-12-23",
@@ -17847,6 +18029,7 @@
     "128049782697403078": "2026-12-23",
     "128281229895049926": "2026-12-24",
     "128374688383410886": "2026-12-23",
+    "128457564072354502": "2026-12-24",
     "129787011069289158": "2026-12-23",
     "130116589679715014": "2026-12-24",
     "131007468976120518": "2026-12-24",
@@ -17861,6 +18044,7 @@
     "134851705224209094": "2026-12-23",
     "135049617317208774": "2026-12-23",
     "135368132091880134": "2026-12-23",
+    "135457055094776518": "2026-12-24",
     "136207815378117318": "2026-12-22",
     "136775506975433414": "2026-12-23",
     "136916244463788742": "2026-12-24",
@@ -17880,6 +18064,7 @@
     "141356416014131910": "2026-12-23",
     "141373149206717126": "2026-12-22",
     "141492603370513094": "2026-12-23",
+    "142202009175368390": "2026-12-24",
     "142545743998001862": "2026-12-23",
     "142917928684004038": "2026-12-24",
     "143199403660714694": "2026-12-24",
@@ -17903,6 +18088,7 @@
     "76728977959330502": "2026-12-23",
     "77140195308118726": "2026-12-24",
     "77915900761514694": "2026-12-23",
+    "77998776450458310": "2026-12-24",
     "78277090331239110": "2026-12-24",
     "78864229540471494": "2026-12-24",
     "78936131587973830": "2026-12-24",
@@ -17928,6 +18114,7 @@
     "84177069725885126": "2026-12-23",
     "84983046108783302": "2026-12-24",
     "85467436815393478": "2026-12-23",
+    "85545824263512774": "2026-12-24",
     "86072627772170950": "2026-12-24",
     "87053735741530822": "2026-12-23",
     "87124104485708486": "2026-12-23",
@@ -17944,6 +18131,8 @@
     "93758214050325190": "2026-12-23",
     "93809135182586566": "2026-12-23",
     "93898951538680518": "2026-12-24",
+    "94215682022875846": "2026-12-24",
+    "94324325099676358": "2026-12-24",
     "94380537631646406": "2026-12-23",
     "94517220670874310": "2026-12-23",
     "94835735445545670": "2026-12-24",
@@ -18011,6 +18200,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=139071": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=139571": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=139576": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=140552": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=140731": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=140737": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=140887": "2026-12-23",
@@ -18113,6 +18303,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=148689": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=148770": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=148829": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=148925": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=149061": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149062": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149065": "2026-12-23",
@@ -18132,6 +18323,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149536": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149579": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=149611": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149642": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=149669": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149673": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149678": "2026-12-23",
@@ -18148,6 +18340,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149800": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=149818": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149828": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149854": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=149887": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=149894": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=149948": "2026-12-23",
@@ -18211,6 +18404,17 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150450": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150458": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150462": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150491": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150495": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150496": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150497": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150498": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150499": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150500": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150501": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150502": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150503": "2026-12-24",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150509": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150541": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150559": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150599": "2026-12-23",
@@ -18225,6 +18429,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150660": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150662": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150663": "2026-12-23",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150667": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150670": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150673": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150718": "2026-12-24",
@@ -18255,7 +18460,7 @@
    "started": "2026-12-22"
   }
  },
- "digest_at": 1798043494.7341526,
+ "digest_at": 1798099772.06622,
  "outbox": [],
  "profiles": {
   "ALT": {
@@ -18283,16 +18488,7 @@
   }
  },
  "public_outbox": [],
- "searches": [
-  {
-   "at": 1797992913.6592014,
-   "profile": "ALT",
-   "terms": [
-    "alternan",
-    "apprenti"
-   ]
-  }
- ],
+ "searches": [],
  "tg_offset": 750004784,
  "workday": {
   "rate_limited": 0,
