@@ -2,8 +2,8 @@
  "companies": {
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556919643": "2026-12-23",
     "1970393556932425": "2026-12-23",
@@ -247,7 +247,7 @@
   },
   "https://careers.amd.com/careers-home/jobs": {
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 12
+   "fails": 13
   },
   "https://careers.bcg.com/global/en/search-results": {
    "count": 966,
@@ -1452,6 +1452,7 @@
     "https://careers.ey.com/ey/job/Noida-Tech-S-and-T-Enterprise-Architect-Commercial-Sector-Architecture-Senior-manager-GDSF04-UP-201301/1411240133/": "2026-12-24",
     "https://careers.ey.com/ey/job/Noida-Tech-S-and-T-Wintel-Platform-and-Migration-Specialist-ISR-Manager-GDSF02-UP-201301/1424263933/": "2026-12-23",
     "https://careers.ey.com/ey/job/Operations-Support-Engineer-%28AssociateSenior%2C-Contract-Renewable%29%2C-Technology-Consulting-048583/1381135933/": "2026-12-25",
+    "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultant%28e%29-Data-Product-Owner-%28HF%29-92037/1388072133/": "2026-12-25",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultant%28e%29-Exp%C3%A9riment%C3%A9%28e%29-Corporate-Treasury-Financial-Services-Paris-FH-92037/1381790633/": "2026-12-25",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultant-%C3%A0-Senior-Manager-Microsoft-FH-92037/1391065633/": "2026-12-25",
     "https://careers.ey.com/ey/job/Paris-La-D%C3%A9fense-Consultant-Customer-Transformation-&-Agentic-CRM-secteur-Consumer-Product-&-Retail-FH-92037/1460804533/": "2026-12-25",
@@ -1735,6 +1736,7 @@
     "352013": "2026-12-25",
     "352174": "2026-12-23",
     "352175": "2026-12-23",
+    "352221": "2026-12-25",
     "352227": "2026-12-25",
     "352266": "2026-12-25",
     "352279": "2026-12-25",
@@ -1746,6 +1748,10 @@
     "352543": "2026-12-25",
     "352544": "2026-12-25",
     "352545": "2026-12-25",
+    "352546": "2026-12-25",
+    "352547": "2026-12-25",
+    "352548": "2026-12-25",
+    "352549": "2026-12-25",
     "352848": "2026-12-25",
     "352849": "2026-12-25",
     "352950": "2026-12-22",
@@ -1873,6 +1879,7 @@
     "355319": "2026-12-25",
     "355320": "2026-12-25",
     "355321": "2026-12-25",
+    "355344": "2026-12-25",
     "355348": "2026-12-25",
     "355368": "2026-12-25",
     "355369": "2026-12-25",
@@ -1895,8 +1902,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446716096811": "2026-12-24",
     "446717672570": "2026-12-25",
@@ -1916,6 +1923,7 @@
     "446720845422": "2026-12-22",
     "446720885431": "2026-12-25",
     "446721046069": "2026-12-22",
+    "446721078152": "2026-12-25",
     "446721133677": "2026-12-25",
     "446721152333": "2026-12-22",
     "446721190462": "2026-12-25",
@@ -1929,6 +1937,7 @@
     "446722059498": "2026-12-24",
     "446722116543": "2026-12-23",
     "446722175025": "2026-12-25",
+    "446722208482": "2026-12-25",
     "446722250040": "2026-12-23",
     "446722309859": "2026-12-23",
     "446722311211": "2026-12-23",
@@ -1939,6 +1948,7 @@
     "446722436087": "2026-12-23",
     "446722438998": "2026-12-25",
     "446722449458": "2026-12-23",
+    "446722477792": "2026-12-25",
     "446722501173": "2026-12-25",
     "446722621779": "2026-12-25",
     "446722651717": "2026-12-25",
@@ -2042,7 +2052,7 @@
   },
   "https://careers.se.com/jobs": {
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 12
+   "fails": 13
   },
   "https://careers.smartrecruiters.com/BoschGroup": {
    "count": 1000,
@@ -3522,7 +3532,7 @@
    "started": "2026-12-22"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 426,
+   "count": 425,
    "fails": 0,
    "seen": {
     "743999878030532": "2026-12-25",
@@ -13230,7 +13240,7 @@
     "114438029": "2026-12-25",
     "114438030": "2026-12-25",
     "114438043": "2026-12-25",
-    "114438049": "2026-12-24",
+    "114438049": "2026-12-25",
     "114438056": "2026-12-25",
     "114438069": "2026-12-25",
     "114438082": "2026-12-24",
@@ -14997,7 +15007,7 @@
   },
   "https://jobs.booking.com": {
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 12
+   "fails": 13
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
@@ -15128,7 +15138,7 @@
    "started": "2026-12-22"
   },
   "https://jobs.jobvite.com/nutanix/jobs": {
-   "count": 117,
+   "count": 118,
    "fails": 0,
    "seen": {
     "https://jobs.jobvite.com/nutanix/job/o0h7AfwI": "2026-12-25",
@@ -15186,6 +15196,7 @@
     "https://jobs.jobvite.com/nutanix/job/oK6yAfwI": "2026-12-23",
     "https://jobs.jobvite.com/nutanix/job/oKYcBfwf": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oLzYAfwC": "2026-12-25",
+    "https://jobs.jobvite.com/nutanix/job/oMdbBfwv": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oO81Afwh": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oOVcBfwg": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oOsfBfwQ": "2026-12-25",
@@ -15211,6 +15222,7 @@
     "https://jobs.jobvite.com/nutanix/job/oZ26Afwr": "2026-12-23",
     "https://jobs.jobvite.com/nutanix/job/oZU0Afwd": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oZVaBfwp": "2026-12-25",
+    "https://jobs.jobvite.com/nutanix/job/oZeeBfwM": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oZx7AfwX": "2026-12-23",
     "https://jobs.jobvite.com/nutanix/job/oa8cBfwP": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oajSAfwF": "2026-12-25",
@@ -15254,6 +15266,7 @@
     "https://jobs.jobvite.com/nutanix/job/ovm9Bfwl": "2026-12-24",
     "https://jobs.jobvite.com/nutanix/job/owhfBfwn": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oxL3AfwF": "2026-12-25",
+    "https://jobs.jobvite.com/nutanix/job/oxOWAfwB": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oxPEAfwk": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oxYWAfwL": "2026-12-25",
     "https://jobs.jobvite.com/nutanix/job/oy3NAfwI": "2026-12-25",
@@ -17085,7 +17098,7 @@
     "301572": "2026-12-22",
     "301867": "2026-12-25",
     "301937": "2026-12-25",
-    "302185": "2026-12-24",
+    "302185": "2026-12-25",
     "302594": "2026-12-25",
     "302779": "2026-12-25",
     "302805": "2026-12-24",
@@ -17222,7 +17235,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 6,
+   "fails": 7,
    "seen": {
     "210571410": "2026-12-24",
     "210699495": "2026-12-24",
@@ -17828,6 +17841,9 @@
     "10635288": "2026-12-25",
     "10635289": "2026-12-25",
     "10635290": "2026-12-25",
+    "10635292": "2026-12-25",
+    "10635293": "2026-12-25",
+    "10635294": "2026-12-25",
     "10635295": "2026-12-25",
     "10635296": "2026-12-25",
     "10635297": "2026-12-25",
@@ -17951,6 +17967,10 @@
     "10636411": "2026-12-25",
     "10636412": "2026-12-25",
     "10636413": "2026-12-25",
+    "10636414": "2026-12-25",
+    "10636415": "2026-12-25",
+    "10636416": "2026-12-25",
+    "10636417": "2026-12-25",
     "10636418": "2026-12-25",
     "10636419": "2026-12-25",
     "10636420": "2026-12-25",
