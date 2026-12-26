@@ -2,8 +2,8 @@
  "companies": {
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
    "seen": {
     "1970393556919643": "2026-12-23",
     "1970393556932425": "2026-12-23",
@@ -247,7 +247,7 @@
   },
   "https://careers.amd.com/careers-home/jobs": {
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 17
+   "fails": 18
   },
   "https://careers.bcg.com/global/en/search-results": {
    "count": 966,
@@ -1225,8 +1225,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.e",
-   "fails": 2,
+   "fails": 0,
+   "feed": "successfactors:[\"https://careers.ey.com/ey/search/\"]",
    "seen": {
     "https://careers.ey.com/ey/job/AWS-Engineer-Senior-Associate%2C-AI-&-Data%2C-Technology-Consulting-048583/1291695701/": "2026-12-26",
     "https://careers.ey.com/ey/job/Almaty-Manager-in-Audit-Department-050060/1459554633/": "2026-12-22",
@@ -1814,6 +1814,7 @@
     "350052": "2026-12-23",
     "350382": "2026-12-26",
     "350946": "2026-12-26",
+    "351337": "2026-12-26",
     "351425": "2026-12-23",
     "351448": "2026-12-23",
     "351455": "2026-12-26",
@@ -1946,7 +1947,7 @@
     "355183": "2026-12-26",
     "355185": "2026-12-26",
     "355197": "2026-12-24",
-    "355198": "2026-12-24",
+    "355198": "2026-12-26",
     "355201": "2026-12-24",
     "355203": "2026-12-24",
     "355208": "2026-12-24",
@@ -2138,7 +2139,7 @@
   },
   "https://careers.se.com/jobs": {
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 17
+   "fails": 18
   },
   "https://careers.smartrecruiters.com/BoschGroup": {
    "count": 1000,
@@ -5914,6 +5915,7 @@
     "5518785008": "2026-12-26",
     "5519123008": "2026-12-26",
     "5519125008": "2026-12-26",
+    "5519901008": "2026-12-26",
     "5519906008": "2026-12-26",
     "5519911008": "2026-12-26"
    },
@@ -15119,7 +15121,7 @@
   },
   "https://jobs.booking.com": {
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 17
+   "fails": 18
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
@@ -17371,7 +17373,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 11,
+   "fails": 12,
    "seen": {
     "210571410": "2026-12-24",
     "210699495": "2026-12-24",
@@ -17740,7 +17742,7 @@
    "started": "2026-12-22"
   },
   "https://talent.lowes.com/in/en": {
-   "count": 37,
+   "count": 35,
    "fails": 0,
    "feed": "phenom:[\"https://talent.lowes.com\", \"LOWEUS\", \"en_in\", \"in\", \"page13\"]",
    "seen": {
@@ -18117,6 +18119,7 @@
     "10636431": "2026-12-26",
     "10636445": "2026-12-24",
     "10636468": "2026-12-26",
+    "10636469": "2026-12-26",
     "10636473": "2026-12-26",
     "10636525": "2026-12-23",
     "10636547": "2026-12-26",
@@ -19129,6 +19132,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150988": "2026-12-26",
     "https://careers.ibm.com/careers/JobDetail?jobId=150993": "2026-12-26",
     "https://careers.ibm.com/careers/JobDetail?jobId=151008": "2026-12-26",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151018": "2026-12-26",
     "https://careers.ibm.com/careers/JobDetail?jobId=151028": "2026-12-26",
     "https://careers.ibm.com/careers/JobDetail?jobId=151032": "2026-12-26",
     "https://careers.ibm.com/careers/JobDetail?jobId=151040": "2026-12-26",
