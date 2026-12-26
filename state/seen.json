@@ -2,8 +2,8 @@
  "companies": {
   "https://apply.careers.microsoft.com/careers": {
    "count": 60,
-   "fails": 0,
-   "feed": "eightfold:[\"apply.careers.microsoft.com\", \"microsoft.com\"]",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&start=0&num=10&sort_by=timestamp",
+   "fails": 1,
    "seen": {
     "1970393556919643": "2026-12-23",
     "1970393556932425": "2026-12-23",
@@ -247,7 +247,7 @@
   },
   "https://careers.amd.com/careers-home/jobs": {
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 16
+   "fails": 17
   },
   "https://careers.bcg.com/global/en/search-results": {
    "count": 966,
@@ -1225,8 +1225,8 @@
   },
   "https://careers.ey.com/ey/search/": {
    "count": 50,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caus",
-   "fails": 1,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.ey.com', port=443): Max retries exceeded with url: /ey/search/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.e",
+   "fails": 2,
    "seen": {
     "https://careers.ey.com/ey/job/AWS-Engineer-Senior-Associate%2C-AI-&-Data%2C-Technology-Consulting-048583/1291695701/": "2026-12-26",
     "https://careers.ey.com/ey/job/Almaty-Manager-in-Audit-Department-050060/1459554633/": "2026-12-22",
@@ -1988,8 +1988,8 @@
   },
   "https://careers.qualcomm.com/careers": {
    "count": 60,
-   "error": "HTTPError: 403 Client Error: FORBIDDEN for url: https://careers.qualcomm.com/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&sort_by=timestamp",
-   "fails": 1,
+   "fails": 0,
+   "feed": "eightfold:[\"careers.qualcomm.com\", \"qualcomm.com\"]",
    "seen": {
     "446716096811": "2026-12-24",
     "446717672570": "2026-12-26",
@@ -2138,7 +2138,7 @@
   },
   "https://careers.se.com/jobs": {
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 16
+   "fails": 17
   },
   "https://careers.smartrecruiters.com/BoschGroup": {
    "count": 1000,
@@ -4090,7 +4090,8 @@
     "744000168853459": "2026-12-26",
     "744000168857269": "2026-12-26",
     "744000168871879": "2026-12-26",
-    "744000168884551": "2026-12-26"
+    "744000168884551": "2026-12-26",
+    "744000169006129": "2026-12-26"
    },
    "started": "2026-12-22"
   },
@@ -5169,7 +5170,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/anthropic": {
-   "count": 736,
+   "count": 738,
    "fails": 0,
    "seen": {
     "4017331008": "2026-12-26",
@@ -5900,6 +5901,7 @@
     "5515849008": "2026-12-26",
     "5515865008": "2026-12-26",
     "5516268008": "2026-12-26",
+    "5516474008": "2026-12-26",
     "5517542008": "2026-12-26",
     "5517700008": "2026-12-26",
     "5517744008": "2026-12-26",
@@ -5911,7 +5913,9 @@
     "5518026008": "2026-12-26",
     "5518785008": "2026-12-26",
     "5519123008": "2026-12-26",
-    "5519125008": "2026-12-26"
+    "5519125008": "2026-12-26",
+    "5519906008": "2026-12-26",
+    "5519911008": "2026-12-26"
    },
    "started": "2026-12-22"
   },
@@ -10582,7 +10586,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/okta": {
-   "count": 314,
+   "count": 313,
    "fails": 0,
    "seen": {
     "6671260": "2026-12-26",
@@ -13352,7 +13356,7 @@
     "114438056": "2026-12-26",
     "114438069": "2026-12-26",
     "114438082": "2026-12-24",
-    "114438087": "2026-12-24",
+    "114438087": "2026-12-26",
     "114438095": "2026-12-26",
     "114438102": "2026-12-26",
     "114438107": "2026-12-26",
@@ -13366,11 +13370,11 @@
     "114438204": "2026-12-26",
     "114438205": "2026-12-26",
     "114438207": "2026-12-26",
-    "114438209": "2026-12-24",
+    "114438209": "2026-12-26",
     "114438210": "2026-12-26",
     "114438211": "2026-12-26",
-    "114438212": "2026-12-24",
-    "114438216": "2026-12-24",
+    "114438212": "2026-12-26",
+    "114438216": "2026-12-26",
     "114438218": "2026-12-26",
     "114438219": "2026-12-26",
     "114438225": "2026-12-26",
@@ -15115,7 +15119,7 @@
   },
   "https://jobs.booking.com": {
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 16
+   "fails": 17
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
@@ -17367,7 +17371,7 @@
   "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs": {
    "count": 100,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fails": 10,
+   "fails": 11,
    "seen": {
     "210571410": "2026-12-24",
     "210699495": "2026-12-24",
@@ -18210,7 +18214,8 @@
     "10637588": "2026-12-26",
     "10637618": "2026-12-26",
     "10637619": "2026-12-26",
-    "10637634": "2026-12-26"
+    "10637634": "2026-12-26",
+    "10637640": "2026-12-26"
    },
    "started": "2026-12-22"
   },
