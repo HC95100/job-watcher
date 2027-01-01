@@ -105,6 +105,7 @@
     "1970393557072529": "2027-01-01",
     "1970393557072536": "2026-12-29",
     "1970393557072549": "2026-12-29",
+    "1970393557073076": "2027-01-01",
     "1970393557073081": "2026-12-23",
     "1970393557073282": "2026-12-23",
     "1970393557073452": "2026-12-30",
@@ -394,7 +395,7 @@
   },
   "https://careers.amd.com/careers-home/jobs": {
    "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='c",
-   "fails": 38
+   "fails": 39
   },
   "https://careers.bcg.com/global/en/search-results": {
    "count": 965,
@@ -2632,7 +2633,7 @@
     "446720885431": "2026-12-25",
     "446721046069": "2026-12-22",
     "446721078152": "2026-12-30",
-    "446721109383": "2026-12-31",
+    "446721109383": "2027-01-01",
     "446721133677": "2026-12-28",
     "446721152333": "2026-12-22",
     "446721190462": "2026-12-30",
@@ -2640,7 +2641,7 @@
     "446721363334": "2027-01-01",
     "446721371953": "2027-01-01",
     "446721466609": "2027-01-01",
-    "446721599635": "2026-12-31",
+    "446721599635": "2027-01-01",
     "446721636089": "2026-12-22",
     "446721658131": "2027-01-01",
     "446721689446": "2026-12-22",
@@ -2653,8 +2654,9 @@
     "446722059498": "2026-12-24",
     "446722116543": "2026-12-23",
     "446722175025": "2026-12-30",
-    "446722196979": "2026-12-31",
-    "446722201352": "2026-12-31",
+    "446722191867": "2027-01-01",
+    "446722196979": "2027-01-01",
+    "446722201352": "2027-01-01",
     "446722208482": "2026-12-30",
     "446722250040": "2026-12-23",
     "446722309859": "2026-12-23",
@@ -2779,7 +2781,7 @@
     "446722974811": "2027-01-01",
     "446722978341": "2027-01-01",
     "446722980571": "2026-12-30",
-    "446722986773": "2026-12-31",
+    "446722986773": "2027-01-01",
     "446722993858": "2027-01-01",
     "446722995032": "2027-01-01",
     "446722995760": "2027-01-01",
@@ -2826,7 +2828,7 @@
   },
   "https://careers.se.com/jobs": {
    "error": "ReadTimeout: HTTPSConnectionPool(host='careers.se.com', port=443): Read timed out. (read timeout=25)",
-   "fails": 38
+   "fails": 39
   },
   "https://careers.smartrecruiters.com/BoschGroup": {
    "count": 1000,
@@ -4673,7 +4675,7 @@
    "started": "2026-12-22"
   },
   "https://careers.smartrecruiters.com/averydennison": {
-   "count": 418,
+   "count": 416,
    "fails": 0,
    "seen": {
     "743999878030532": "2027-01-01",
@@ -5322,6 +5324,19 @@
     "25020913": "2027-01-01",
     "25020914": "2027-01-01",
     "25020918": "2027-01-01",
+    "25020930": "2027-01-01",
+    "25020931": "2027-01-01",
+    "25020932": "2027-01-01",
+    "25020933": "2027-01-01",
+    "25020934": "2027-01-01",
+    "25020935": "2027-01-01",
+    "25020936": "2027-01-01",
+    "25020937": "2027-01-01",
+    "25020938": "2027-01-01",
+    "25020939": "2027-01-01",
+    "25020941": "2027-01-01",
+    "25020943": "2027-01-01",
+    "25020944": "2027-01-01",
     "25020950": "2027-01-01",
     "25020954": "2026-12-30",
     "25020970": "2027-01-01",
@@ -5349,7 +5364,9 @@
     "25021072": "2027-01-01",
     "25021088": "2026-12-30",
     "25021105": "2027-01-01",
-    "25021116": "2027-01-01"
+    "25021116": "2027-01-01",
+    "25021122": "2027-01-01",
+    "25021123": "2027-01-01"
    },
    "started": "2026-12-22"
   },
@@ -5810,7 +5827,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/agoda": {
-   "count": 284,
+   "count": 285,
    "fails": 0,
    "seen": {
     "3317368": "2027-01-01",
@@ -6056,6 +6073,7 @@
     "8413153": "2027-01-01",
     "8413400": "2026-12-24",
     "8413403": "2026-12-24",
+    "8413895": "2027-01-01",
     "8415939": "2027-01-01",
     "8416604": "2027-01-01",
     "8418817": "2027-01-01",
@@ -10750,7 +10768,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/gleanwork": {
-   "count": 112,
+   "count": 111,
    "fails": 0,
    "seen": {
     "4006731005": "2027-01-01",
@@ -12612,7 +12630,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/robinhood": {
-   "count": 214,
+   "count": 199,
    "fails": 0,
    "seen": {
     "5616144": "2027-01-01",
@@ -14030,7 +14048,7 @@
    "started": "2026-12-22"
   },
   "https://job-boards.greenhouse.io/towerresearchcapital": {
-   "count": 87,
+   "count": 86,
    "fails": 0,
    "seen": {
     "16619": "2027-01-01",
@@ -16443,7 +16461,7 @@
   },
   "https://jobs.booking.com": {
    "error": "ConnectionError: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.booking.com'",
-   "fails": 38
+   "fails": 39
   },
   "https://jobs.chargebee.com/": {
    "count": 0,
@@ -16471,8 +16489,10 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Software-System-Architect-KA-560066/1460580800/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Advanced-Data-Scientist-KA-560066/1379967700/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Advanced-Mechanical-Integrity-Engineer-KA-560066/1388458500/": "2026-12-26",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Analyzer-Engineer-KA-560066/1390915400/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Application-Support-Engineer-OR-Platform-Administration-Engineer%28SQL%2CERStudio-&-Azure%29-KA-560066/1424065400/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Artificial-Intelligence-Scientist-KA-560066/1435637000/": "2026-12-31",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Bangalore-Career-Fair-21&22-November-Business-Compliance-Advisor-KA-560066/1380528300/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Business-Development-Manager-%28BDM%29-KA-560066/1387560500/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Business-Systems-specialist-KA-560066/1414434200/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Citizen-Data-Science-Specialist-KA-560066/1443957900/": "2026-12-26",
@@ -16482,6 +16502,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Contracts-Manager-KA-560066/1387665800/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Cost-&-Schedule-Advisor-KA-560066/1460579600/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Development-Planning-Advisor-Advanced-KA-560066/1460585300/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Digital-Product-Management-Advisor-Advanced-KA-560066/1421835100/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-DocuSign-CLM-Technical-Analyst-KA-560066/1388014600/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Energy-Component-Analyst-KA-560066/1381625100/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Engineering-Lead-KA-560066/1452477500/": "2026-12-23",
@@ -16493,8 +16514,10 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Global-Trading-Market-Risk-Product-Control-Advisor-KA-560066/1397955600/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-HPC-System-Engineer-KA-560066/1389001100/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-INH2026-SAP-System-Architect-KA-560066/1460581800/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Instrumentation-&-Controls-Engineer-KA-560066/1390912000/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lab-Quality-Advisor-KA-560066/1387679700/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lead-Data-Steward-KA-560066/1401905600/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Lean-Advisor-KA-560066/1455488200/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Legal-Counsel-KA-560066/1455066000/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Loss-Control-Advisor-KA-560066/1388479900/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Market-Insights-Lead-KA-560066/1412268400/": "2026-12-27",
@@ -16502,14 +16525,18 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Modern-Accounting-&-Technology-Office-%28MA&TO%29-Analyst-KA-560066/1387644400/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Network-Engineer-%28Site-Reliability-Engineer%29-KA-560066/1389484900/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Offshore-Installation-Engineer-Coordinator-KA-560066/1395802200/": "2026-12-25",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Oilfield-Chemicals-Engineer-Advanced-KA-560066/1455458300/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Operations-Integrity-Advisor-Advanced-KA-560066/1460602200/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Pipeline-Integrity-Engineer-KA-560066/1390107700/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Print-Engineer-KA-560066/1460218000/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Process-Design-Engineer-Advanced-KA-560066/1460210700/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Development-Advisor-Finished-Lubricants-Technology-KA-560066/1390939900/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Lifecycle-Manager-KA-560066/1402335200/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Product-Performance-Advisor-KA-560066/1390945900/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Production-Engineer-Oil-&-Gas-KA-560066/1454273000/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Controls-Advisor-Advanced-KA-560066/1460213600/": "2026-12-24",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Project-Management-Advisor-Advanced-KA-560066/1460585100/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reliability-&-Maintenance-Engineer-Tanks-KA-560066/1447601100/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Reservoir-Engineer-KA-560066/1453687700/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-SC-Demand-Planning-Analyst-KA-560066/1419940100/": "2026-12-27",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Safety-&-Risk-Specialist-KA-560066/1415152800/": "2026-12-30",
@@ -16518,9 +16545,11 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Software-Developer-High-Performance-Computing-KA-560066/1389051000/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Sr_-Production-Engineer-KA-560066/1454272700/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Sr_-Reservoir-Engineer-KA-560066/1454267900/": "2027-01-01",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Static-Equipment-Engineer-Pressure-Vessel-and-Heat-Exchanger-KA-560066/1390917000/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supplier-Development-Manager-KA-560066/1387656900/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Supply-Chain-Advanced-Analytics-Advisor-KA-560066/1387709400/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Systems-Completion-Advisor-Advanced-KA-560066/1460579700/": "2026-12-24",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Technology-Solutions-Professional-Finished-Lubricants-KA-560066/1390943500/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Terms-and-Conditions-Advisor-KA-560066/1405713400/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-Venture-Planning-Advisor-KA-560066/1404076500/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Bangkok-HR-Business-Partner-Advisor-Associate-Bang-10500/1454660400/": "2027-01-01",
@@ -16577,6 +16606,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Biofuel-Trading-Analyst-LND/1415450100/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Freight-Trading-Analyst%2C-Asset-Book-LND/1415497900/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Gas-Trading-Analyst-LND/1379255600/": "2026-12-23",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/London-Power-Portfolio-Originator-LND/1391239000/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Senior-European-Gas-Originator-Structured-Trader-LND/1415283500/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/London-Sr_-Crude-Med-Trader-LND/1435987000/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Machelen-Fabrication-Operations-Research-technician-VBR-1831/1454341000/": "2027-01-01",
@@ -16589,6 +16619,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Technology-Operations-Specialist-Prah-13000/1406210000/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Praha-Technology-Support-Engineer-Prah-13000/1406197400/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Rotterdam-Process-Engineer-Netherlands-2027-ZH-3197-KA/1446274300/": "2026-12-30",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-AP-Mobility-Market-Developer-SH-200241/1390928700/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Application-Development-Engineer-Anode-Materials-SH-200241/1416917800/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Characterization-Scientist-Advanced-SH-200241/1434690500/": "2026-12-28",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Shanghai-Chemical-Synthesis-Technician-Associate-Proxxima-Lab-1-SH-200241/1461302700/": "2026-12-31",
@@ -16608,6 +16639,7 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Internship-Trading-Developer-%281H2027%29-98633/1435230600/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Mechanical-Apprentice-Technician-%28WSDip%29-628498/1414008500/": "2026-12-25",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Process-Technician-%28Work-Study-Diploma-Program%29-1-627596/1455045900/": "2027-01-01",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Rotating-Equipment-Engineer-Advanced-627596/1447586100/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Sales-Representative-Associate-98633/1453769900/": "2026-12-27",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Market-Risk-Analyst-Petroleum-Products-and-Feedstocks-Markets-98633/1453707300/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-Trading-Operator-98633/1453288500/": "2026-12-25",
@@ -16638,15 +16670,18 @@
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Litigation-Attorney-TX-77389/1415256000/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-Crude-&-Freight-TX-77389/1384683000/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Market-Risk-Analyst-North-America-Crude-&-Freight-TX-77389/1379604100/": "2026-12-25",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Material-&-Catalyst-Testing-Technologist-TX-77389/1447961300/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Materials-Strategy-Advisor-Advanced-TX-77389/1461590200/": "2026-12-31",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-PhD-Early-Career-Full-Time-Opportunities-TX-77389/1415279800/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-PhD-Students-Seeking-Internship-Opportunities-TX-77389/1415301000/": "2026-12-29",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Physical-&-Elemental-Properties-Technologist-TX-77389/1437544000/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Postdoctoral-Researcher-Explainable-AI-for-3D-Data-TX-77389/1409576100/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-STEM-Early-Career-Full-Time-Opportunities-TX-77389/1415272400/": "2026-12-29",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-STEM-Students-Seeking-Internship-or-Co-op-Opportunities-TX-77389/1415276000/": "2026-12-30",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Development-Manager%2C-Infrastructure-TX-77389/1379126000/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Sales-Representative-Polymers-Midwest-Territory-TX-77389/1453755300/": "2026-12-26",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Senior-Tax-Planning-Advisor-TX-77389/1379657400/": "2026-12-25",
+    "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Specialized-Testing%2C-Emerging-Energy-Technologist-TX-77389/1447941800/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Specialized-Testing%2C-Separations-Technologist-TX-77389/1447531000/": "2027-01-01",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-Surface-Science-&-Microscopy-Scientist-TX-77389/1388362400/": "2026-12-23",
     "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-System-Trader-TX-77389/1390289200/": "2027-01-01",
@@ -16672,6 +16707,8 @@
     "https://jobs.exxonmobil.com/job/London-Allegro-ETRM-Business-Analyst-LND/1436355900/": "2026-12-31",
     "https://jobs.exxonmobil.com/job/London-Market-Risk-Supervisor-EAME-Crude-&-Freight-LND/1379611300/": "2026-12-26",
     "https://jobs.exxonmobil.com/job/London-Trading-Market-Risk-Advisor-EAME-Freight-LND/1381218700/": "2026-12-30",
+    "https://jobs.exxonmobil.com/job/London-Trading-Market-Risk-Advisor-EMEA-Gas-LND/1382451200/": "2027-01-01",
+    "https://jobs.exxonmobil.com/job/London-Trading-Market-Risk-Advisor-EMEA-Power-LND/1382452200/": "2027-01-01",
     "https://jobs.exxonmobil.com/job/Rotterdam-Blending-Process-Operator-ZH-3196-KC/1383271700/": "2026-12-25"
    },
    "started": "2026-12-22"
@@ -17804,7 +17841,9 @@
     "744000169508980": "2027-01-01",
     "744000169518449": "2027-01-01",
     "744000169533324": "2027-01-01",
-    "744000169545957": "2027-01-01"
+    "744000169545957": "2027-01-01",
+    "744000169605729": "2027-01-01",
+    "744000169615291": "2027-01-01"
    },
    "started": "2026-12-22"
   },
@@ -19040,6 +19079,7 @@
     "210800890": "2026-12-24",
     "210801154": "2027-01-01",
     "210801163": "2026-12-23",
+    "210801231": "2027-01-01",
     "210801925": "2027-01-01",
     "210801970": "2026-12-30",
     "210802083": "2026-12-30",
@@ -19047,6 +19087,7 @@
     "210802189": "2027-01-01",
     "210803212": "2026-12-28",
     "210803247": "2026-12-23",
+    "210803317": "2027-01-01",
     "210803426": "2026-12-31",
     "210803493": "2026-12-23",
     "210803536": "2026-12-30",
@@ -19143,6 +19184,7 @@
     "210812731": "2027-01-01",
     "210812781": "2026-12-29",
     "210812914": "2026-12-30",
+    "210812920": "2027-01-01",
     "210812928": "2026-12-23",
     "210813003": "2026-12-23",
     "210813007": "2026-12-29",
@@ -19167,7 +19209,7 @@
     "210814301": "2026-12-24",
     "210814307": "2026-12-31",
     "210814311": "2027-01-01",
-    "210814313": "2026-12-23",
+    "210814313": "2027-01-01",
     "210814402": "2026-12-29",
     "210814458": "2026-12-23",
     "210814474": "2027-01-01",
@@ -19196,6 +19238,7 @@
     "210815292": "2026-12-22",
     "210815328": "2026-12-22",
     "210815362": "2026-12-28",
+    "210815376": "2027-01-01",
     "210815419": "2026-12-22",
     "210815530": "2026-12-24",
     "210815558": "2026-12-24",
@@ -19459,11 +19502,14 @@
     "210819715": "2026-12-29",
     "210819718": "2026-12-29",
     "210819730": "2026-12-23",
+    "210819739": "2027-01-01",
     "210819743": "2026-12-23",
     "210819748": "2026-12-31",
+    "210819753": "2027-01-01",
     "210819757": "2026-12-23",
     "210819759": "2026-12-23",
     "210819763": "2026-12-29",
+    "210819768": "2027-01-01",
     "210819775": "2026-12-28",
     "210819780": "2026-12-23",
     "210819789": "2026-12-31",
@@ -19555,6 +19601,7 @@
     "210820242": "2026-12-31",
     "210820254": "2026-12-30",
     "210820255": "2026-12-30",
+    "210820256": "2027-01-01",
     "210820259": "2026-12-30",
     "210820264": "2026-12-30",
     "210820267": "2027-01-01",
@@ -19615,7 +19662,8 @@
     "210820677": "2027-01-01",
     "210820680": "2027-01-01",
     "210820681": "2027-01-01",
-    "210820684": "2027-01-01"
+    "210820684": "2027-01-01",
+    "210820697": "2027-01-01"
    },
    "started": "2026-12-22"
   },
@@ -21497,6 +21545,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=146281": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=146407": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=146444": "2026-12-29",
+    "https://careers.ibm.com/careers/JobDetail?jobId=146508": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=146577": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=146603": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=146616": "2026-12-24",
@@ -21599,6 +21648,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=149550": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=149554": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=149556": "2026-12-30",
+    "https://careers.ibm.com/careers/JobDetail?jobId=149561": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=149579": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=149583": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=149600": "2027-01-01",
@@ -21659,6 +21709,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150023": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150028": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150036": "2026-12-31",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150037": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150038": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150040": "2026-12-28",
     "https://careers.ibm.com/careers/JobDetail?jobId=150045": "2026-12-23",
@@ -21723,11 +21774,13 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=150331": "2026-12-27",
     "https://careers.ibm.com/careers/JobDetail?jobId=150354": "2026-12-31",
     "https://careers.ibm.com/careers/JobDetail?jobId=150363": "2027-01-01",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150366": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150368": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150376": "2026-12-24",
     "https://careers.ibm.com/careers/JobDetail?jobId=150377": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150378": "2026-12-23",
     "https://careers.ibm.com/careers/JobDetail?jobId=150379": "2027-01-01",
+    "https://careers.ibm.com/careers/JobDetail?jobId=150396": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150398": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150401": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=150402": "2026-12-30",
@@ -21930,6 +21983,7 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151286": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=151288": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=151291": "2027-01-01",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151334": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=151335": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=151337": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=151338": "2027-01-01",
@@ -21963,7 +22017,9 @@
     "https://careers.ibm.com/careers/JobDetail?jobId=151518": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=151532": "2027-01-01",
     "https://careers.ibm.com/careers/JobDetail?jobId=151559": "2027-01-01",
-    "https://careers.ibm.com/careers/JobDetail?jobId=151562": "2027-01-01"
+    "https://careers.ibm.com/careers/JobDetail?jobId=151562": "2027-01-01",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151591": "2027-01-01",
+    "https://careers.ibm.com/careers/JobDetail?jobId=151592": "2027-01-01"
    },
    "started": "2026-12-22"
   }
